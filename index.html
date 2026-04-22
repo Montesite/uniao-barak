@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>União Barak</title>
+  <meta name="description" content="União Barak - Soluções completas em segurança eletrônica para residências e empresas em São Paulo. Câmeras CFTV, alarmes, controle de acesso e monitoramento 24h.">
+  <meta property="og:title" content="União Barak | Soluções em Segurança">
+  <meta property="og:description" content="União Barak - Soluções completas em segurança eletrônica para residências e empresas em São Paulo. Câmeras CFTV, alarmes, controle de acesso e monitoramento 24h.">
+  <meta property="og:image" content="1775832049300_logo_da_uniao_barak.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.uniaobarak.com.br">
+  <link rel="icon" type="image/png" href="1775832049300_logo_da_uniao_barak-removebg-preview.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Source+Sans+3:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Source Sans 3', sans-serif; color: #1a1a1a; background: #fff; overflow-x: hidden; line-height: 1.6; }
+    img { max-width: 100%; height: auto; display: block; }
+    a { text-decoration: none; color: inherit; }
+    ul { list-style: none; }
+
+    :root {
+      --orange: #E84010;
+      --orange-dark: #C43200;
+      --black: #0A0A0A;
+      --dark: #141414;
+      --dark2: #1C1C1C;
+      --white: #ffffff;
+      --offwhite: #F7F6F4;
+      --lightgray: #EBEBEB;
+      --gray: #777;
+      --hh: 78px;
+    }
+
+    h1, h2, h3, h4 { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; line-height: 1.05; letter-spacing: 0.02em; text-transform: uppercase; }
+    .container { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+    section { scroll-margin-top: var(--hh); }
+
+    .lbl { display: inline-block; font-size: .72rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: var(--orange); margin-bottom: 10px; }
+    .sh { font-size: clamp(1.9rem, 4vw, 2.8rem); color: var(--black); margin-bottom: 14px; }
+    .sh--white { color: #fff; }
+    .sdesc { font-size: .97rem; color: var(--gray); line-height: 1.72; max-width: 540px; }
+    .sdesc--white { color: rgba(255,255,255,.55); }
+
+    /* BUTTONS */
+    .btn { display: inline-flex; align-items: center; gap: 8px; padding: 13px 30px; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: .95rem; letter-spacing: .09em; text-transform: uppercase; cursor: pointer; border: 2px solid transparent; transition: .25s; }
+    .btn--orange { background: var(--orange); color: #fff; border-color: var(--orange); }
+    .btn--orange:hover { background: var(--orange-dark); border-color: var(--orange-dark); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(232,64,16,.3); }
+    .btn--outline-white { background: transparent; color: #fff; border-color: rgba(255,255,255,.55); }
+    .btn--outline-white:hover { background: rgba(255,255,255,.12); border-color: rgba(255,255,255,.9); }
+    .btn--outline-orange { background: transparent; color: var(--orange); border-color: var(--orange); }
+    .btn--outline-orange:hover { background: var(--orange); color: #fff; }
+    .btn--wa { background: #25D366; color: #fff; border-color: #25D366; }
+    .btn--wa:hover { background: #1aad54; border-color: #1aad54; transform: translateY(-2px); }
+    .btn--lg { padding: 16px 40px; font-size: 1.05rem; }
+
+    /* HEADER */
+    #header { position: fixed; top: 0; left: 0; width: 100%; height: var(--hh); z-index: 1000; transition: background .3s, box-shadow .3s; }
+    #header:not(.scrolled) { background: linear-gradient(to bottom, rgba(0,0,0,.82), transparent); }
+    #header.scrolled { background: var(--black); box-shadow: 0 2px 20px rgba(0,0,0,.4); }
+    .nav { display: flex; align-items: center; justify-content: space-between; height: var(--hh); max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+    .nav-logo { background: rgba(255,255,255,.92); padding: 4px 10px; border-radius: 4px; }
+    .nav-logo img { height: 50px; width: auto; }
+    .nav-links { display: flex; gap: 28px; align-items: center; }
+    .nav-links a { font-family: 'Barlow Condensed', sans-serif; font-weight: 600; font-size: .9rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.82); transition: color .2s; }
+    .nav-links a:hover { color: var(--orange); }
+    .nav-cta { display: inline-flex; align-items: center; gap: 6px; padding: 9px 18px; background: var(--orange); color: #fff; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: .85rem; letter-spacing: .08em; text-transform: uppercase; border: 2px solid var(--orange); transition: .2s; }
+    .nav-cta:hover { background: var(--orange-dark); border-color: var(--orange-dark); }
+    .hamburger { display: none; flex-direction: column; gap: 5px; padding: 8px; background: none; border: none; cursor: pointer; }
+    .hamburger span { display: block; width: 24px; height: 2px; background: #fff; transition: .3s; }
+    .hamburger.active span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .hamburger.active span:nth-child(2) { opacity: 0; }
+    .hamburger.active span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+    .mobile-nav { display: none; position: fixed; top: var(--hh); left: 0; right: 0; background: var(--black); padding: 20px 24px 28px; flex-direction: column; gap: 2px; z-index: 999; border-top: 2px solid var(--orange); }
+    .mobile-nav.open { display: flex; }
+    .mobile-nav a { font-family: 'Barlow Condensed', sans-serif; font-weight: 600; font-size: 1.1rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.82); padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,.07); transition: color .2s; }
+    .mobile-nav a:hover { color: var(--orange); }
+    .mobile-nav a:last-child { border-bottom: none; }
+
+    /* HERO */
+    .hero { position: relative; min-height: 100vh; display: flex; align-items: center; background-image: url('1775832049829_0_tecnico_da_uniao_barak_instalando_camera_de_seguranca_1_.png'); background-size: cover; background-position: center right; }
+    @media (min-width: 769px) { .hero { background-attachment: fixed; } }
+    .hero-ov { position: absolute; inset: 0; background: linear-gradient(110deg, rgba(0,0,0,.88) 0%, rgba(0,0,0,.72) 55%, rgba(8,3,0,.5) 100%); }
+    .hero-inner { position: relative; z-index: 2; padding: 130px 24px 90px; max-width: 1200px; margin: 0 auto; }
+    .hero-eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: .72rem; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--orange); padding: 6px 14px; border: 1px solid rgba(232,64,16,.5); background: rgba(232,64,16,.08); margin-bottom: 20px; }
+    .hero-eyebrow i { font-size: .7rem; }
+    .hero h1 { font-size: clamp(4.5rem, 13vw, 10rem); font-weight: 900; color: #fff; line-height: .92; margin-bottom: 4px; }
+    .hero h1 em { color: var(--orange); font-style: normal; display: block; }
+    .hero h2 { font-size: clamp(1rem, 2.2vw, 1.35rem); font-family: 'Source Sans 3', sans-serif; font-weight: 300; text-transform: none; letter-spacing: 0; color: rgba(255,255,255,.82); max-width: 540px; line-height: 1.55; margin-top: 20px; margin-bottom: 40px; }
+    .hero-btns { display: flex; flex-wrap: wrap; gap: 14px; }
+    .hero-line { position: absolute; bottom: 0; left: 0; right: 0; height: 5px; background: var(--orange); }
+
+    /* FEATURES BAR */
+    .fbar { background: var(--orange); padding: 0; }
+    .fbar-grid { display: grid; grid-template-columns: repeat(4, 1fr); }
+    .fbar-item { display: flex; align-items: center; gap: 14px; padding: 22px 28px; border-right: 1px solid rgba(255,255,255,.22); }
+    .fbar-item:last-child { border-right: none; }
+    .fbar-item i { font-size: 1.5rem; color: #fff; flex-shrink: 0; }
+    .fbar-item div strong { display: block; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 1rem; letter-spacing: .06em; text-transform: uppercase; color: #fff; }
+    .fbar-item div span { display: block; font-size: .78rem; color: rgba(255,255,255,.7); }
+
+    /* SOBRE */
+    #sobre { padding: 100px 0; background: var(--offwhite); }
+    .sobre-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: center; margin-bottom: 80px; }
+    .sobre-text p { font-size: .975rem; color: #444; line-height: 1.78; margin-bottom: 18px; }
+    .sobre-text p:last-child { margin-bottom: 0; }
+    .sobre-img { position: relative; }
+    .sobre-img::before { content: ''; position: absolute; top: -14px; left: -14px; right: 14px; bottom: 14px; border: 2px solid var(--orange); pointer-events: none; }
+    .sobre-img img { position: relative; z-index: 1; width: 100%; object-fit: cover; aspect-ratio: 4/3; }
+    .mvv-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+    .mvv-card { background: var(--white); padding: 38px 30px; border-top: 3px solid var(--orange); box-shadow: 0 4px 24px rgba(0,0,0,.06); }
+    .mvv-icon { width: 50px; height: 50px; background: rgba(232,64,16,.1); display: flex; align-items: center; justify-content: center; margin-bottom: 18px; }
+    .mvv-icon i { font-size: 1.25rem; color: var(--orange); }
+    .mvv-card h3 { font-size: 1.45rem; color: var(--black); margin-bottom: 12px; }
+    .mvv-card p { font-size: .88rem; color: #555; line-height: 1.72; }
+    .mvv-card ul { display: flex; flex-direction: column; gap: 8px; }
+    .mvv-card li { display: flex; align-items: flex-start; gap: 9px; font-size: .88rem; color: #555; line-height: 1.55; }
+    .mvv-card li::before { content: '▪'; color: var(--orange); font-size: .7rem; margin-top: 4px; flex-shrink: 0; }
+
+    /* SERVIÇOS */
+    #servicos { padding: 100px 0; background: linear-gradient(rgba(20,20,20,.84), rgba(20,20,20,.84)), url('https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat; }
+    .sec-header { text-align: center; margin-bottom: 60px; }
+    .sec-header .sdesc { margin: 0 auto; }
+    .serv-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 2px; }
+    .serv-card { background: var(--dark2); padding: 38px 30px; border-bottom: 3px solid transparent; transition: background .3s, border-color .3s, transform .3s; }
+    .serv-card:hover { background: #222; border-bottom-color: var(--orange); transform: translateY(-4px); }
+    .serv-ico { width: 54px; height: 54px; background: rgba(232,64,16,.13); display: flex; align-items: center; justify-content: center; margin-bottom: 18px; clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 10px 100%, 0 calc(100% - 10px)); transition: background .3s; }
+    .serv-card:hover .serv-ico { background: rgba(232,64,16,.22); }
+    .serv-ico i { font-size: 1.35rem; color: var(--orange); }
+    .serv-card h3 { font-size: 1.2rem; color: #fff; margin-bottom: 10px; }
+    .serv-card p { font-size: .855rem; color: rgba(255,255,255,.5); line-height: 1.7; }
+
+    /* PRODUTOS */
+    #produtos { padding: 100px 0; background: linear-gradient(rgba(255,255,255,.91), rgba(255,255,255,.91)), url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat; }
+    .prod-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 22px; }
+    .prod-card { background: var(--offwhite); padding: 30px 24px; border: 1px solid var(--lightgray); transition: box-shadow .3s, transform .3s, border-color .3s; }
+    .prod-card:hover { box-shadow: 0 8px 32px rgba(0,0,0,.08); transform: translateY(-4px); border-color: var(--orange); }
+    .prod-ico { width: 46px; height: 46px; background: rgba(232,64,16,.1); display: flex; align-items: center; justify-content: center; margin-bottom: 14px; }
+    .prod-ico i { font-size: 1.15rem; color: var(--orange); }
+    .prod-card h3 { font-size: 1.05rem; color: var(--black); margin-bottom: 7px; }
+    .prod-card p { font-size: .83rem; color: var(--gray); line-height: 1.65; }
+
+    /* PLANOS */
+    #planos { padding: 100px 0; background: linear-gradient(rgba(10,10,10,.86), rgba(10,10,10,.86)), url('https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat; }
+    .planos-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 28px; }
+    .plano-card { background: var(--dark2); border: 1px solid rgba(255,255,255,.07); padding: 44px 34px; position: relative; transition: border-color .3s, transform .3s; }
+    .plano-card:hover { border-color: var(--orange); transform: translateY(-4px); }
+    .plano-card.featured { border-color: var(--orange); }
+    .plano-badge { position: absolute; top: -13px; left: 50%; transform: translateX(-50%); background: var(--orange); color: #fff; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; padding: 4px 16px; white-space: nowrap; }
+    .plano-ico { width: 56px; height: 56px; background: rgba(232,64,16,.13); display: flex; align-items: center; justify-content: center; margin-bottom: 22px; }
+    .plano-ico i { font-size: 1.4rem; color: var(--orange); }
+    .plano-card h3 { font-size: 1.55rem; color: #fff; margin-bottom: 10px; }
+    .plano-desc { font-size: .87rem; color: rgba(255,255,255,.5); margin-bottom: 26px; line-height: 1.65; }
+    .plano-feats { display: flex; flex-direction: column; gap: 9px; margin-bottom: 30px; }
+    .plano-feats li { display: flex; align-items: flex-start; gap: 9px; font-size: .875rem; color: rgba(255,255,255,.78); line-height: 1.5; }
+    .plano-feats li i { color: var(--orange); font-size: .8rem; margin-top: 4px; flex-shrink: 0; }
+    .plano-btn { display: block; width: 100%; padding: 13px; background: transparent; border: 1px solid rgba(232,64,16,.45); color: var(--orange); font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: .95rem; letter-spacing: .08em; text-transform: uppercase; text-align: center; transition: background .25s, color .25s, border-color .25s; }
+    .plano-btn:hover, .plano-card.featured .plano-btn { background: var(--orange); color: #fff; border-color: var(--orange); }
+
+    /* DEPOIMENTOS */
+    #depoimentos { padding: 100px 0; background: var(--offwhite); }
+    .dep-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(255px, 1fr)); gap: 22px; }
+    .dep-card { background: var(--white); padding: 34px 28px; border-top: 3px solid var(--orange); box-shadow: 0 4px 18px rgba(0,0,0,.05); transition: transform .3s, box-shadow .3s; }
+    .dep-card:hover { transform: translateY(-4px); box-shadow: 0 8px 30px rgba(0,0,0,.1); }
+    .dep-stars { color: var(--orange); font-size: .95rem; letter-spacing: 2px; margin-bottom: 14px; }
+    .dep-text { font-size: .93rem; color: #444; line-height: 1.76; margin-bottom: 18px; font-style: italic; }
+    .dep-author { display: flex; align-items: center; gap: 12px; }
+    .dep-av { width: 38px; height: 38px; background: var(--orange); display: flex; align-items: center; justify-content: center; color: #fff; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 1rem; flex-shrink: 0; clip-path: polygon(0 0, calc(100% - 7px) 0, 100% 7px, 100% 100%, 7px 100%, 0 calc(100% - 7px)); }
+    .dep-info strong { display: block; font-size: .88rem; font-weight: 600; color: var(--black); }
+    .dep-info span { font-size: .78rem; color: var(--gray); }
+
+    /* CONTATO */
+    #contato { padding: 100px 0; background: linear-gradient(rgba(20,20,20,.86), rgba(20,20,20,.86)), url('https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat; }
+    .contato-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+    .contato-items { display: flex; flex-direction: column; gap: 22px; margin: 28px 0 40px; }
+    .ci { display: flex; align-items: flex-start; gap: 14px; }
+    .ci-ico { width: 42px; height: 42px; background: rgba(232,64,16,.14); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .ci-ico i { color: var(--orange); font-size: .95rem; }
+    .ci-text strong { display: block; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: .75rem; letter-spacing: .12em; text-transform: uppercase; color: var(--orange); margin-bottom: 3px; }
+    .ci-text span, .ci-text a { font-size: .93rem; color: rgba(255,255,255,.7); line-height: 1.55; display: block; }
+    .ci-text a:hover { color: var(--orange); }
+    .cta-box { background: var(--dark2); border: 1px solid rgba(255,255,255,.07); border-top: 3px solid var(--orange); padding: 48px 40px; text-align: center; }
+    .cta-box h3 { font-size: 1.9rem; color: #fff; margin-bottom: 14px; }
+    .cta-box p { font-size: .95rem; color: rgba(255,255,255,.55); line-height: 1.7; margin-bottom: 30px; }
+    .cta-box .hours-note { font-size: .78rem; color: rgba(255,255,255,.32); margin-top: 14px; display: flex; align-items: center; justify-content: center; gap: 6px; }
+
+    /* FOOTER */
+    footer { background: var(--black); border-top: 1px solid rgba(255,255,255,.06); padding: 60px 0 0; }
+    .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 48px; margin-bottom: 48px; }
+    .footer-brand img { height: 80px; margin-bottom: 14px; background: rgba(255,255,255,.92); padding: 6px 14px; border-radius: 4px; }
+    .footer-brand p { font-size: .85rem; color: rgba(255,255,255,.38); line-height: 1.75; max-width: 310px; }
+    .footer-col h4 { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: .82rem; letter-spacing: .14em; text-transform: uppercase; color: var(--orange); margin-bottom: 14px; }
+    .footer-col ul { display: flex; flex-direction: column; gap: 8px; }
+    .footer-col li a, .footer-col li span { font-size: .85rem; color: rgba(255,255,255,.4); transition: color .2s; }
+    .footer-col li a:hover { color: var(--orange); }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,.06); padding: 20px 24px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; max-width: 1200px; margin: 0 auto; }
+    .footer-bottom p { font-size: .78rem; color: rgba(255,255,255,.28); }
+
+    /* WHATSAPP FLOAT */
+    .wa-float { position: fixed; bottom: 26px; right: 26px; width: 54px; height: 54px; background: #25D366; border-radius: 50%; display: flex; align-items: center; justify-content: center; z-index: 9998; box-shadow: 0 4px 14px rgba(37,211,102,.35); transition: background .2s, transform .2s; }
+    .wa-float:hover { background: #1aad54; transform: scale(1.08); }
+    .wa-float i { font-size: 1.55rem; color: #fff; }
+
+    /* FADE IN ANIMATION */
+    .fi { opacity: 0; transform: translateY(28px); transition: opacity .65s ease, transform .65s ease; }
+    .fi.vis { opacity: 1; transform: translateY(0); }
+    .fi-d1 { transition-delay: .1s; }
+    .fi-d2 { transition-delay: .2s; }
+    .fi-d3 { transition-delay: .3s; }
+    .fi-d4 { transition-delay: .4s; }
+    .fi-d5 { transition-delay: .5s; }
+    .fi-d6 { transition-delay: .6s; }
+
+    /* RESPONSIVE */
+    @media (min-width: 769px) {
+      .serv-grid { grid-template-columns: repeat(4, 1fr); }
+      .serv-card:last-child { grid-column: span 2; }
+      .prod-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+    @media (max-width: 1024px) {
+      .sobre-grid { gap: 44px; }
+      .contato-grid { gap: 48px; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+      .footer-brand { grid-column: 1 / -1; }
+    }
+    @media (max-width: 768px) {
+      .nav-links, .nav-cta { display: none; }
+      .hamburger { display: flex; }
+      .fbar-grid { grid-template-columns: repeat(2, 1fr); }
+      .fbar-item:nth-child(2) { border-right: none; }
+      .fbar-item:nth-child(3), .fbar-item:nth-child(4) { border-top: 1px solid rgba(255,255,255,.22); }
+      .sobre-grid { grid-template-columns: 1fr; gap: 44px; }
+      .sobre-img::before { display: none; }
+      .mvv-grid { grid-template-columns: 1fr; }
+      .contato-grid { grid-template-columns: 1fr; gap: 48px; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .footer-bottom { flex-direction: column; text-align: center; }
+      .cta-box { padding: 36px 24px; }
+      .hero { background-attachment: scroll; }
+    }
+    @media (max-width: 520px) {
+      .fbar-grid { grid-template-columns: 1fr; }
+      .fbar-item { border-right: none; border-bottom: 1px solid rgba(255,255,255,.22); }
+      .fbar-item:last-child { border-bottom: none; }
+      .planos-grid { grid-template-columns: 1fr; }
+      .dep-grid { grid-template-columns: 1fr; }
+      .hero-btns { flex-direction: column; align-items: flex-start; }
+      .hero-btns .btn { width: 100%; justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- WhatsApp flutuante -->
+<a href="https://wa.me/551143275361" class="wa-float" aria-label="Fale conosco pelo WhatsApp" target="_blank" rel="noopener">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<!-- Header -->
+<header id="header">
+  <nav class="nav">
+    <a href="#inicio" class="nav-logo">
+      <img src="1775832049300_logo_da_uniao_barak-removebg-preview.png" alt="União Barak - Soluções em Segurança">
+    </a>
+    <ul class="nav-links">
+      <li><a href="#inicio">Início</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#produtos">Produtos</a></li>
+      <li><a href="#planos">Planos</a></li>
+      <li><a href="#depoimentos">Depoimentos</a></li>
+      <li><a href="#contato">Contato</a></li>
+      <li><a href="vitrine.html">Vitrine</a></li>
+    </ul>
+    <a href="https://wa.me/551143275361" class="nav-cta" target="_blank" rel="noopener">
+      <i class="fab fa-whatsapp"></i> Fale conosco
+    </a>
+    <button class="hamburger" id="hambBtn" aria-label="Abrir menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<!-- Menu mobile -->
+<nav class="mobile-nav" id="mobileNav">
+  <a href="#inicio">Início</a>
+  <a href="#sobre">Sobre</a>
+  <a href="#servicos">Serviços</a>
+  <a href="#produtos">Produtos</a>
+  <a href="#planos">Planos</a>
+  <a href="#depoimentos">Depoimentos</a>
+  <a href="#contato">Contato</a>
+  <a href="https://wa.me/551143275361" target="_blank" rel="noopener" style="color:var(--orange)!important;margin-top:8px;">
+    <i class="fab fa-whatsapp"></i> Fale conosco no WhatsApp
+  </a>
+</nav>
+
+<main>
+  <!-- HERO -->
+  <section id="inicio" class="hero">
+    <div class="hero-ov"></div>
+    <div class="hero-inner">
+      <span class="hero-eyebrow"><i class="fas fa-shield-halved"></i> Segurança eletrônica profissional</span>
+      <h1>UNIÃO<em>BARAK</em></h1>
+      <h2>Soluções completas em segurança eletrônica para proteção da sua família, residência e negócio.</h2>
+      <div class="hero-btns">
+        <a href="https://wa.me/551143275361" class="btn btn--orange btn--lg" target="_blank" rel="noopener">
+          <i class="fab fa-whatsapp"></i> Solicitar orçamento
+        </a>
+        <a href="#servicos" class="btn btn--outline-white btn--lg">Ver serviços</a>
+      </div>
+    </div>
+    <div class="hero-line"></div>
+  </section>
+
+  <!-- FEATURES BAR -->
+  <div class="fbar">
+    <div class="fbar-grid">
+      <div class="fbar-item">
+        <i class="fas fa-camera"></i>
+        <div>
+          <strong>Câmeras CFTV</strong>
+          <span>Monitoramento em HD</span>
+        </div>
+      </div>
+      <div class="fbar-item">
+        <i class="fas fa-bell"></i>
+        <div>
+          <strong>Alarmes</strong>
+          <span>Proteção total</span>
+        </div>
+      </div>
+      <div class="fbar-item">
+        <i class="fas fa-mobile-screen"></i>
+        <div>
+          <strong>Acesso remoto</strong>
+          <span>Controle pelo celular</span>
+        </div>
+      </div>
+      <div class="fbar-item">
+        <i class="fas fa-headset"></i>
+        <div>
+          <strong>Suporte técnico</strong>
+          <span>Atendimento especializado</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SOBRE -->
+  <section id="sobre">
+    <div class="container" style="padding-top:100px;padding-bottom:100px;">
+      <div class="sobre-grid">
+        <div class="sobre-text fi">
+          <span class="lbl">Nossa história</span>
+          <h2 class="sh">Sobre a União Barak</h2>
+          <p>A União Barak nasceu com um propósito claro: proteger vidas, famílias e patrimônios por meio da segurança eletrônica, levando tranquilidade e confiança a cada cliente atendido.</p>
+          <p>Tudo começou com o desejo de empreender com honestidade, responsabilidade e fé, enxergando a necessidade crescente de segurança nos lares e empresas. Com dedicação, trabalho duro e compromisso com a qualidade, a empresa deu seus primeiros passos oferecendo serviços de instalação e manutenção de sistemas de segurança.</p>
+          <p>O nome <strong>União Barak</strong> carrega um significado forte: união, parceria e força. Inspirada em princípios sólidos, a empresa acredita que o sucesso vem da confiança, da transparência e do compromisso com cada pessoa atendida.</p>
+          <div style="margin-top:28px;">
+            <a href="#contato" class="btn btn--orange">Fale com a gente</a>
+          </div>
+        </div>
+        <div class="sobre-img fi fi-d2">
+          <img src="1775832050775_1_instalacao_de_cerca_eletrica_residencial.png" alt="Técnico da União Barak instalando cerca elétrica residencial">
+        </div>
+      </div>
+
+      <div class="mvv-grid">
+        <div class="mvv-card fi fi-d1">
+          <div class="mvv-icon"><i class="fas fa-bullseye"></i></div>
+          <h3>Missão</h3>
+          <p>Oferecer soluções completas em segurança eletrônica, garantindo proteção, tranquilidade e confiança por meio de tecnologia de qualidade, atendimento ágil e compromisso com a excelência.</p>
+        </div>
+        <div class="mvv-card fi fi-d2">
+          <div class="mvv-icon"><i class="fas fa-eye"></i></div>
+          <h3>Visão</h3>
+          <p>Ser reconhecida como empresa de referência em segurança eletrônica, destacando-se pela inovação, credibilidade e pela capacidade de proteger vidas, patrimônios e negócios com eficiência.</p>
+        </div>
+        <div class="mvv-card fi fi-d3">
+          <div class="mvv-icon"><i class="fas fa-star"></i></div>
+          <h3>Valores</h3>
+          <ul>
+            <li>Compromisso com a segurança</li>
+            <li>Ética e transparência</li>
+            <li>Qualidade e tecnologia</li>
+            <li>Atendimento humanizado</li>
+            <li>Inovação contínua</li>
+            <li>União e parceria</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section id="servicos">
+    <div class="container" style="padding-top:100px;padding-bottom:100px;">
+      <div class="sec-header fi">
+        <span class="lbl">O que fazemos</span>
+        <h2 class="sh sh--white">Nossos serviços</h2>
+        <p class="sdesc sdesc--white">Soluções completas em segurança eletrônica para residências, empresas e comércios, com tecnologia de ponta e suporte especializado.</p>
+      </div>
+      <div class="serv-grid">
+        <div class="serv-card fi fi-d1">
+          <div class="serv-ico"><i class="fas fa-camera"></i></div>
+          <h3>Câmeras de segurança (CFTV)</h3>
+          <p>Monitoramento em tempo real com imagens de alta qualidade para residências e empresas, com acesso remoto pelo celular.</p>
+        </div>
+        <div class="serv-card fi fi-d2">
+          <div class="serv-ico"><i class="fas fa-bell"></i></div>
+          <h3>Sistemas de alarme</h3>
+          <p>Proteção contra invasões com sensores modernos, sirene de alta potência e alertas imediatos no celular.</p>
+        </div>
+        <div class="serv-card fi fi-d3">
+          <div class="serv-ico"><i class="fas fa-mobile-screen"></i></div>
+          <h3>Monitoramento remoto</h3>
+          <p>Acesso às câmeras e sistemas de segurança direto pelo celular, de qualquer lugar, a qualquer hora.</p>
+        </div>
+        <div class="serv-card fi fi-d1">
+          <div class="serv-ico"><i class="fas fa-door-open"></i></div>
+          <h3>Controle de acesso</h3>
+          <p>Instalação de fechaduras digitais, biometria, interfone e portões eletrônicos para controle total dos acessos.</p>
+        </div>
+        <div class="serv-card fi fi-d2">
+          <div class="serv-ico"><i class="fas fa-gear"></i></div>
+          <h3>Automação de portões</h3>
+          <p>Instalação e manutenção de motores para portões residenciais e comerciais com segurança e praticidade.</p>
+        </div>
+        <div class="serv-card fi fi-d3">
+          <div class="serv-ico"><i class="fas fa-screwdriver-wrench"></i></div>
+          <h3>Manutenção e suporte técnico</h3>
+          <p>Revisão, reparos e suporte especializado para garantir o funcionamento contínuo dos seus sistemas.</p>
+        </div>
+        <div class="serv-card fi fi-d1">
+          <div class="serv-ico"><i class="fas fa-pen-ruler"></i></div>
+          <h3>Projetos personalizados</h3>
+          <p>Soluções sob medida de acordo com as necessidades e o orçamento de cada cliente, do projeto à execução.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUTOS -->
+  <section id="produtos">
+    <div class="container" style="padding-top:100px;padding-bottom:100px;">
+      <div class="sec-header fi">
+        <span class="lbl">Equipamentos</span>
+        <h2 class="sh">Produtos que trabalhamos</h2>
+        <p class="sdesc">Trabalhamos com equipamentos modernos e de alta qualidade, garantindo eficiência, durabilidade e proteção para nossos clientes.</p>
+      </div>
+      <div class="prod-grid">
+        <div class="prod-card fi fi-d1">
+          <div class="prod-ico"><i class="fas fa-camera"></i></div>
+          <h3>Câmeras de segurança</h3>
+          <p>Modelos internos, externos, com visão noturna, HD e acesso remoto.</p>
+        </div>
+        <div class="prod-card fi fi-d2">
+          <div class="prod-ico"><i class="fas fa-hard-drive"></i></div>
+          <h3>DVR e NVR</h3>
+          <p>Equipamentos para armazenamento e gerenciamento das imagens das câmeras.</p>
+        </div>
+        <div class="prod-card fi fi-d3">
+          <div class="prod-ico"><i class="fas fa-bell"></i></div>
+          <h3>Centrais de alarme</h3>
+          <p>Sistemas completos para proteção contra invasões com acionamento automático.</p>
+        </div>
+        <div class="prod-card fi fi-d4">
+          <div class="prod-ico"><i class="fas fa-satellite-dish"></i></div>
+          <h3>Sensores de presença</h3>
+          <p>Sensores infravermelhos, magnéticos e de movimento para detecção precisa.</p>
+        </div>
+        <div class="prod-card fi fi-d1">
+          <div class="prod-ico"><i class="fas fa-lock"></i></div>
+          <h3>Fechaduras digitais</h3>
+          <p>Acesso por senha, biometria ou cartão com segurança e praticidade.</p>
+        </div>
+        <div class="prod-card fi fi-d2">
+          <div class="prod-ico"><i class="fas fa-phone-volume"></i></div>
+          <h3>Vídeo porteiros</h3>
+          <p>Comunicação segura com controle de acesso para residências e empresas.</p>
+        </div>
+        <div class="prod-card fi fi-d3">
+          <div class="prod-ico"><i class="fas fa-gears"></i></div>
+          <h3>Motores para portões</h3>
+          <p>Automação de portões residenciais e comerciais com segurança e durabilidade.</p>
+        </div>
+        <div class="prod-card fi fi-d4">
+          <div class="prod-ico"><i class="fas fa-plug"></i></div>
+          <h3>Nobreaks e fontes</h3>
+          <p>Garantem o funcionamento dos sistemas mesmo em casos de falta de energia.</p>
+        </div>
+        <div class="prod-card fi fi-d5">
+          <div class="prod-ico"><i class="fas fa-database"></i></div>
+          <h3>HDs para armazenamento</h3>
+          <p>Discos rígidos específicos para gravação contínua e de alta durabilidade.</p>
+        </div>
+      </div>
+      <div style="text-align:center; margin-top:48px;">
+        <a href="vitrine.html" class="btn btn--orange btn--lg">
+          <i class="fas fa-store"></i> Ver vitrine completa de produtos
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLANOS -->
+  <section id="planos">
+    <div class="container" style="padding-top:100px;padding-bottom:100px;">
+      <div class="sec-header fi">
+        <span class="lbl">Planos especiais</span>
+        <h2 class="sh sh--white">Segurança contínua para você</h2>
+        <p class="sdesc sdesc--white">Planos inteligentes pensados para garantir proteção, economia e tranquilidade para residências e empresas.</p>
+      </div>
+      <div class="planos-grid">
+        <div class="plano-card fi fi-d1">
+          <div class="plano-ico"><i class="fas fa-screwdriver-wrench"></i></div>
+          <h3>Manutenção preventiva</h3>
+          <p class="plano-desc">Ideal para quem já possui sistema de segurança e deseja evitar falhas e garantir o funcionamento contínuo.</p>
+          <ul class="plano-feats">
+            <li><i class="fas fa-check"></i> Revisão periódica dos equipamentos</li>
+            <li><i class="fas fa-check"></i> Limpeza e ajustes técnicos</li>
+            <li><i class="fas fa-check"></i> Atualização de sistemas</li>
+            <li><i class="fas fa-check"></i> Identificação e correção de falhas</li>
+            <li><i class="fas fa-check"></i> Atendimento prioritário</li>
+          </ul>
+          <a href="https://wa.me/551143275361" class="plano-btn" target="_blank" rel="noopener">Saiba mais</a>
+        </div>
+
+        <div class="plano-card fi fi-d2">
+          <div class="plano-ico"><i class="fas fa-boxes-stacked"></i></div>
+          <h3>Comodato de equipamentos</h3>
+          <p class="plano-desc">Perfeito para quem deseja segurança profissional sem precisar investir alto na compra de equipamentos.</p>
+          <ul class="plano-feats">
+            <li><i class="fas fa-check"></i> Instalação completa inclusa</li>
+            <li><i class="fas fa-check"></i> Manutenção inclusa no plano</li>
+            <li><i class="fas fa-check"></i> Suporte técnico especializado</li>
+            <li><i class="fas fa-check"></i> Atualização quando necessário</li>
+            <li><i class="fas fa-check"></i> Sem alto custo inicial</li>
+          </ul>
+          <a href="https://wa.me/551143275361" class="plano-btn" target="_blank" rel="noopener">Saiba mais</a>
+        </div>
+
+        <div class="plano-card featured fi fi-d3">
+          <span class="plano-badge">Mais completo</span>
+          <div class="plano-ico"><i class="fas fa-shield-halved"></i></div>
+          <h3>Comodato alarme + monitoramento 24h</h3>
+          <p class="plano-desc">Segurança total com monitoramento contínuo, equipamentos modernos e suporte especializado, sem investimento inicial.</p>
+          <ul class="plano-feats">
+            <li><i class="fas fa-check"></i> Central de alarme moderna</li>
+            <li><i class="fas fa-check"></i> Sensores de movimento e abertura</li>
+            <li><i class="fas fa-check"></i> Sirene de alta potência</li>
+            <li><i class="fas fa-check"></i> Monitoramento 24 horas por dia</li>
+            <li><i class="fas fa-check"></i> App para controle pelo celular</li>
+            <li><i class="fas fa-check"></i> Notificação em tempo real</li>
+            <li><i class="fas fa-check"></i> Manutenção preventiva e corretiva</li>
+          </ul>
+          <a href="https://wa.me/551143275361" class="plano-btn" target="_blank" rel="noopener">Quero esse plano</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section id="depoimentos">
+    <div class="container" style="padding-top:100px;padding-bottom:100px;">
+      <div class="sec-header fi">
+        <span class="lbl">Depoimentos</span>
+        <h2 class="sh">O que nossos clientes dizem</h2>
+      </div>
+      <div class="dep-grid">
+        <div class="dep-card fi fi-d1">
+          <div class="dep-stars">★★★★★</div>
+          <p class="dep-text">"Excelente atendimento! Instalaram minhas câmeras rapidamente e com muita qualidade. Me sinto muito mais segura agora."</p>
+          <div class="dep-author">
+            <div class="dep-av">M</div>
+            <div class="dep-info">
+              <strong>Maria S.</strong>
+              <span>Cliente residencial</span>
+            </div>
+          </div>
+        </div>
+        <div class="dep-card fi fi-d2">
+          <div class="dep-stars">★★★★★</div>
+          <p class="dep-text">"Profissionais responsáveis e pontuais. Recomendo demais a União Barak! Serviço feito com cuidado e atenção aos detalhes."</p>
+          <div class="dep-author">
+            <div class="dep-av">J</div>
+            <div class="dep-info">
+              <strong>João M.</strong>
+              <span>Empresário</span>
+            </div>
+          </div>
+        </div>
+        <div class="dep-card fi fi-d3">
+          <div class="dep-stars">★★★★★</div>
+          <p class="dep-text">"Ótimo custo-benefício e suporte muito bom. Sempre que preciso, me atendem rápido. Empresa de confiança!"</p>
+          <div class="dep-author">
+            <div class="dep-av">C</div>
+            <div class="dep-info">
+              <strong>Carlos O.</strong>
+              <span>Cliente residencial</span>
+            </div>
+          </div>
+        </div>
+        <div class="dep-card fi fi-d4">
+          <div class="dep-stars">★★★★★</div>
+          <p class="dep-text">"Serviço impecável! Explicaram tudo direitinho e deixaram tudo funcionando perfeitamente. Super recomendo!"</p>
+          <div class="dep-author">
+            <div class="dep-av">F</div>
+            <div class="dep-info">
+              <strong>Fernanda L.</strong>
+              <span>Lojista</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section id="contato">
+    <div class="container" style="padding-top:100px;padding-bottom:100px;">
+      <div class="contato-grid">
+        <div>
+          <span class="lbl">Fale conosco</span>
+          <h2 class="sh sh--white">Entre em contato</h2>
+          <p class="sdesc sdesc--white">Nossa equipe está pronta para atender você e oferecer a solução de segurança ideal para sua necessidade.</p>
+          <div class="contato-items">
+            <div class="ci">
+              <div class="ci-ico"><i class="fas fa-phone"></i></div>
+              <div class="ci-text">
+                <strong>Telefone</strong>
+                <a href="tel:+551143275361">(11) 4327-5361</a>
+              </div>
+            </div>
+            <div class="ci">
+              <div class="ci-ico"><i class="fab fa-whatsapp"></i></div>
+              <div class="ci-text">
+                <strong>WhatsApp</strong>
+                <a href="https://wa.me/551143275361" target="_blank" rel="noopener">(11) 4327-5361</a>
+              </div>
+            </div>
+            <div class="ci">
+              <div class="ci-ico"><i class="fas fa-envelope"></i></div>
+              <div class="ci-text">
+                <strong>E-mail</strong>
+                <a href="mailto:uniaobarak@uniaobarak.com.br">uniaobarak@uniaobarak.com.br</a>
+              </div>
+            </div>
+            <div class="ci">
+              <div class="ci-ico"><i class="fas fa-location-dot"></i></div>
+              <div class="ci-text">
+                <strong>Localização</strong>
+                <span>São Paulo - SP, CEP 05451-060</span>
+              </div>
+            </div>
+            <div class="ci">
+              <div class="ci-ico"><i class="fas fa-clock"></i></div>
+              <div class="ci-text">
+                <strong>Horário de atendimento</strong>
+                <span>Segunda a sexta, 08h00 às 18h00</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="cta-box fi fi-d2">
+          <i class="fab fa-whatsapp" style="font-size:2.8rem;color:var(--orange);margin-bottom:16px;display:block;"></i>
+          <h3>Solicite seu orçamento</h3>
+          <p>Fale agora com um de nossos especialistas e descubra a solução ideal para proteger sua família e seu patrimônio.</p>
+          <a href="https://wa.me/551143275361?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento." class="btn btn--wa btn--lg" target="_blank" rel="noopener">
+            <i class="fab fa-whatsapp"></i> Falar no WhatsApp
+          </a>
+          <p class="hours-note"><i class="fas fa-clock"></i> Atendimento: seg–sex, 08h–18h</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="1775832049300_logo_da_uniao_barak-removebg-preview.png" alt="União Barak">
+        <p>Mais que segurança, tranquilidade para sua família e seu negócio. Soluções completas em segurança eletrônica para residências e empresas.</p>
+        <p style="margin-top:10px;">CNPJ: 03.153.294/0001-80</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#produtos">Produtos</a></li>
+          <li><a href="#planos">Planos</a></li>
+          <li><a href="#depoimentos">Depoimentos</a></li>
+          <li><a href="#contato">Contato</a></li>
+          <li><a href="vitrine.html">Vitrine</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contato</h4>
+        <ul>
+          <li><a href="tel:+551143275361">(11) 4327-5361</a></li>
+          <li><a href="mailto:uniaobarak@uniaobarak.com.br">uniaobarak@uniaobarak.com.br</a></li>
+          <li><span>São Paulo - SP</span></li>
+          <li><span>CEP 05451-060</span></li>
+          <li><span>Seg–Sex: 08h–18h</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div style="border-top:1px solid rgba(255,255,255,.06);">
+    <div class="footer-bottom">
+      <p>© 2026 União Barak Soluções em Segurança Ltda. Todos os direitos reservados.</p>
+      <p>CNPJ 03.153.294/0001-80</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Rodapé MonteSite - Atualização Automática -->
+<div id="montesite-footer-badge"></div>
+<script src="https://vaabpicspdbolvutnscp.supabase.co/functions/v1/get-footer-iframe"></script>
+
+<script>
+  // Header scroll
+  const header = document.getElementById('header');
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('scrolled', window.scrollY > 50);
+  }, { passive: true });
+
+  // Mobile menu
+  const hambBtn = document.getElementById('hambBtn');
+  const mobileNav = document.getElementById('mobileNav');
+  hambBtn.addEventListener('click', () => {
+    const open = mobileNav.classList.toggle('open');
+    hambBtn.classList.toggle('active', open);
+  });
+  mobileNav.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => {
+      mobileNav.classList.remove('open');
+      hambBtn.classList.remove('active');
+    });
+  });
+
+  // Scroll animations
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('vis');
+      }
+    });
+  }, { threshold: 0.08 });
+  document.querySelectorAll('.fi').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
